@@ -1,0 +1,20 @@
+{
+  "name": "pallets_sphinx_themes",
+  "package": "Pallets-Sphinx-Themes",
+  "version": "1.0.0",
+  "title": "مكتبة pallets_sphinx_themes — مكتبة pallets_sphinx_themes للغة APL للغة APL",
+  "description": "مكتبة pallets_sphinx_themes للغة APL. كلمات عربية للغة APL تلف حزمة pallets_sphinx_themes.",
+  "entry": "pallets_sphinx_themes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Pallets-Sphinx-Themes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pallets_sphinx_themes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pallets_sphinx_themes"
+}
